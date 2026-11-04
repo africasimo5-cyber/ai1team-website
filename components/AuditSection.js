@@ -104,8 +104,8 @@ const cardVariants = {
   visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: "easeOut" } },
 };
 
-// End of 31 October 2026, Lagos time (WAT, UTC+1).
-const DEADLINE = new Date("2026-10-31T23:59:59+01:00").getTime();
+// End of 30 November 2026, Lagos time (WAT, UTC+1).
+const DEADLINE = new Date("2026-11-30T23:59:59+01:00").getTime();
 
 const getTimeLeft = () => {
   const diff = DEADLINE - Date.now();
@@ -267,7 +267,7 @@ const AuditSection = () => {
 
         {/* Deadline text */}
         <p className="text-center text-amber-300 text-sm italic mb-12">
-          ⚡ Offer valid through October 31st, 2026 — don&apos;t miss out
+          ⚡ Offer valid through November 30th, 2026 — don&apos;t miss out
         </p>
 
         <motion.div
