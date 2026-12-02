@@ -12,5 +12,7 @@ export default function ConditionalFooter() {
     return null;
   }
 
-  return <Footer />;
+  // On the BizOS product page the footer drops the agency's US address and
+  // availability badge, and uses BizOS wording for the tagline and newsletter.
+  return <Footer hideAgencyDetails={pathname === "/bizos"} />;
 }

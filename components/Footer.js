@@ -6,7 +6,7 @@ import Image from "next/image";
 import { FaLinkedinIn, FaXTwitter, FaInstagram, FaFacebook, FaLocationDot } from "react-icons/fa6";
 import { FaEnvelope, FaClock } from "react-icons/fa";
 
-const Footer = () => {
+const Footer = ({ hideAgencyDetails = false }) => {
   const [email, setEmail] = useState('');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
@@ -72,7 +72,9 @@ const Footer = () => {
             </div>
 
             <p className="text-[#94a3b8] text-sm leading-relaxed mt-4 max-w-[220px]">
-              Automating businesses with intelligent systems that save time, capture leads, and drive real growth.
+              {hideAgencyDetails
+                ? "Business software built for Nigerian SMEs, by AI1team."
+                : "Automating businesses with intelligent systems that save time, capture leads, and drive real growth."}
             </p>
 
             {/* Social Icons Row */}
@@ -145,17 +147,19 @@ const Footer = () => {
               </div>
 
               {/* Location */}
-              <div className="flex items-start gap-3">
-                <div className="w-8 h-8 flex-shrink-0 flex items-center justify-center rounded-lg bg-white/5 border border-white/10 text-[#94a3b8]">
-                  <FaLocationDot size={14} />
+              {!hideAgencyDetails && (
+                <div className="flex items-start gap-3">
+                  <div className="w-8 h-8 flex-shrink-0 flex items-center justify-center rounded-lg bg-white/5 border border-white/10 text-[#94a3b8]">
+                    <FaLocationDot size={14} />
+                  </div>
+                  <div className="flex flex-col mt-0.5">
+                    <span className="text-xs text-[#94a3b8] mb-0.5">Address</span>
+                    <span className="text-white text-sm leading-snug max-w-[180px]">
+                      30 N Gould St, Sheridan,<br />Wyoming 82801, USA
+                    </span>
+                  </div>
                 </div>
-                <div className="flex flex-col mt-0.5">
-                  <span className="text-xs text-[#94a3b8] mb-0.5">Address</span>
-                  <span className="text-white text-sm leading-snug max-w-[180px]">
-                    30 N Gould St, Sheridan,<br />Wyoming 82801, USA
-                  </span>
-                </div>
-              </div>
+              )}
 
               {/* Response Time */}
               <div className="flex items-start gap-3">
@@ -170,12 +174,14 @@ const Footer = () => {
             </div>
 
             {/* Availability Badge */}
-            <div className="mt-6">
-              <div className="inline-flex items-center gap-2 bg-green-500/10 border border-green-500/20 text-green-300 text-xs font-medium px-3 py-1.5 rounded-full">
-                <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse"></span>
-                Available for New Projects
+            {!hideAgencyDetails && (
+              <div className="mt-6">
+                <div className="inline-flex items-center gap-2 bg-green-500/10 border border-green-500/20 text-green-300 text-xs font-medium px-3 py-1.5 rounded-full">
+                  <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse"></span>
+                  Available for New Projects
+                </div>
               </div>
-            </div>
+            )}
           </div>
 
           {/* Column 4: Newsletter Signup */}
@@ -184,7 +190,9 @@ const Footer = () => {
               Stay Updated
             </h3>
             <p className="text-[#94a3b8] text-sm leading-relaxed mb-5">
-              Get the latest AI automation insights, case studies, and strategies delivered directly to your inbox.
+              {hideAgencyDetails
+                ? "Get BizOS updates, product news, and tips for running your Nigerian business, delivered to your inbox."
+                : "Get the latest AI automation insights, case studies, and strategies delivered directly to your inbox."}
             </p>
             <form className="flex flex-col gap-3" onSubmit={handleSubscribe}>
               <input

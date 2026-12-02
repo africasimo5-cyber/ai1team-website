@@ -2195,8 +2195,6 @@ export default function BizOSPage() {
   }, []);
 
   useEffect(() => {
-    document.title = "BizOS | Run Your Business | AI1team";
-
     let ctx;
     let cancelled = false;
 
@@ -3451,6 +3449,9 @@ export default function BizOSPage() {
             </div>
 
             <p className="bv2-subtext" style={{ margin: "2.5rem auto 0", textAlign: "center", fontSize: "0.9rem" }}>
+              BizOS is built to match the Nigeria Tax Act 2025. VAT tracking and PAYE calculations are included on every plan.
+            </p>
+            <p className="bv2-subtext" style={{ margin: "0.75rem auto 0", textAlign: "center", fontSize: "0.9rem" }}>
               {paymentNote}
             </p>
           </div>

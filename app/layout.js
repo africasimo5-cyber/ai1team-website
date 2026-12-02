@@ -82,13 +82,9 @@ const organizationSchema = {
   url: "https://ai1team.com",
   logo: "https://ai1team.com/logo.png",
   description:
-    "AI automation agency building custom systems for ambitious brands",
+    "AI1team builds AI automation systems for businesses and develops BizOS, business software for Nigerian SMEs.",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "30 N Gould St",
-    addressLocality: "Sheridan",
-    addressRegion: "WY",
-    postalCode: "82801",
     addressCountry: "US",
   },
   contactPoint: {
