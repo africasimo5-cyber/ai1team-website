@@ -19,6 +19,12 @@ export default function sitemap() {
       priority: 0.8,
     },
     {
+      url: 'https://ai1team.com/creators',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: 'https://ai1team.com/contact',
       lastModified: new Date(),
       changeFrequency: 'monthly',

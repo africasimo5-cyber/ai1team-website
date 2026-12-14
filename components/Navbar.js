@@ -22,6 +22,7 @@ const navLinks = [
   { name: "Stories", href: "/stories" },
   { name: "Demos", href: "/demos" },
   { name: "BizOS", href: "/bizos" },
+  { name: "Creators", href: "/creators" },
   { name: "White Label", href: "/white-label" },
   { name: "Contact", href: "/contact" },
 ];
